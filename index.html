@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김가게 | 여성 풋살팀 코치</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-pink': '#F4C7C3',
+                        'light-pink': '#F7D9D6',
+                        'dark-brown': '#6B4636',
+                        'light-brown': '#8B5E3C',
+                    },
+                    fontFamily: {
+                        'sans': ['Noto Sans KR', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-white via-blue-50 to-blue-100 text-dark-brown font-sans">
+
+    <!-- Header/Nav -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm transition-all">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="#home" class="text-2xl font-bold text-dark-brown hover:text-light-brown transition">
+                    김가게
+                </a>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8">
+                <a href="#about" class="nav-link text-dark-brown hover:text-light-brown transition font-medium">소개</a>
+                <a href="#career" class="nav-link text-dark-brown hover:text-light-brown transition font-medium">경력</a>
+                <a href="#portfolio" class="nav-link text-dark-brown hover:text-light-brown transition font-medium">프로젝트</a>
+                <a href="#contact" class="nav-link text-dark-brown hover:text-light-brown transition font-medium">연락처</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-dark-brown text-2xl focus:outline-none">
+                ☰
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-light-pink">
+            <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-4">
+                <a href="#about" class="text-dark-brown hover:text-light-brown transition font-medium">소개</a>
+                <a href="#career" class="text-dark-brown hover:text-light-brown transition font-medium">경력</a>
+                <a href="#portfolio" class="text-dark-brown hover:text-light-brown transition font-medium">프로젝트</a>
+                <a href="#contact" class="text-dark-brown hover:text-light-brown transition font-medium">연락처</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center px-4 py-20">
+        <div class="max-w-2xl text-center">
+            <!-- Profile Avatar Placeholder -->
+            <div class="mb-8 flex justify-center">
+                <div class="w-40 h-40 bg-gradient-to-br from-primary-pink to-light-pink rounded-full flex items-center justify-center shadow-lg">
+                    <span class="text-6xl font-bold text-dark-brown">김</span>
+                </div>
+            </div>
+
+            <h1 class="text-5xl md:text-6xl font-bold text-dark-brown mb-4 animate-fade-in">
+                김가게
+            </h1>
+            <p class="text-2xl md:text-3xl text-light-brown mb-2">
+                Ganea Kim
+            </p>
+            <p class="text-xl text-dark-brown mb-8 font-medium">
+                여성 풋살팀 코치
+            </p>
+            <p class="text-lg text-dark-brown mb-12 leading-relaxed max-w-lg mx-auto">
+                여자 축구 선수 출신으로 10년 이상의 코칭 경력을 가지고 있습니다.
+                <br>모든 연령대를 위한 맞춤형 풋살 교육을 제공합니다.
+            </p>
+
+            <a href="#contact" class="inline-block bg-dark-brown text-white px-8 py-3 rounded-lg font-semibold hover:bg-light-brown transition shadow-md">
+                연락하기
+            </a>
+        </div>
+    </section>
+
+    <!-- Image Divider 1 -->
+    <div class="w-full overflow-hidden">
+        <img src="사진/1.jpg" alt="김가게 코치 활동 사진" class="w-full h-64 md:h-96 object-cover">
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 bg-white/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-dark-brown mb-4">소개</h2>
+            <p class="text-center text-lg text-dark-brown mb-12 max-w-2xl mx-auto">
+                10년 이상의 프로 무대 경험과 코칭 노하우로 모든 연령대의 선수들을 지도하고 있습니다.
+            </p>
+
+            <!-- About Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="about-card bg-gradient-to-br from-primary-pink to-light-pink p-8 rounded-lg shadow-md hover:shadow-xl transition transform hover:scale-105">
+                    <div class="text-4xl mb-4">⚽</div>
+                    <h3 class="text-2xl font-bold text-dark-brown mb-2">선수 출신</h3>
+                    <p class="text-dark-brown">
+                        여자 축구 선수로서 프로 무대에서의 경험을 바탕으로 현장 감각 있는 지도를 합니다.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="about-card bg-gradient-to-br from-primary-pink to-light-pink p-8 rounded-lg shadow-md hover:shadow-xl transition transform hover:scale-105">
+                    <div class="text-4xl mb-4">🏆</div>
+                    <h3 class="text-2xl font-bold text-dark-brown mb-2">10년+ 경력</h3>
+                    <p class="text-dark-brown">
+                        코치로서 10년 이상의 풍부한 경험과 실적을 가지고 있습니다.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="about-card bg-gradient-to-br from-primary-pink to-light-pink p-8 rounded-lg shadow-md hover:shadow-xl transition transform hover:scale-105">
+                    <div class="text-4xl mb-4">👥</div>
+                    <h3 class="text-2xl font-bold text-dark-brown mb-2">전 연령대 가능</h3>
+                    <p class="text-dark-brown">
+                        어린이부터 성인까지 맞춤형 풋살 교육을 제공합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Divider 2 -->
+    <div class="w-full overflow-hidden">
+        <img src="사진/2.jpg" alt="김가게 경기 활동 사진" class="w-full h-64 md:h-96 object-cover">
+    </div>
+
+    <!-- Career Section -->
+    <section id="career" class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-dark-brown mb-16">경력</h2>
+
+            <!-- Timeline -->
+            <div class="space-y-8">
+                <!-- 2010 -->
+                <div class="flex gap-4">
+                    <div class="flex flex-col items-center">
+                        <div class="w-4 h-4 bg-dark-brown rounded-full"></div>
+                        <div class="w-1 h-24 bg-light-brown/30"></div>
+                    </div>
+                    <div class="pb-8">
+                        <p class="text-lg font-bold text-dark-brown">2010</p>
+                        <p class="text-dark-brown text-lg">FC 서울 데뷔</p>
+                        <p class="text-dark-brown text-sm mt-1">프로 무대에서의 첫 도약</p>
+                    </div>
+                </div>
+
+                <!-- 2013 -->
+                <div class="flex gap-4">
+                    <div class="flex flex-col items-center">
+                        <div class="w-4 h-4 bg-dark-brown rounded-full"></div>
+                        <div class="w-1 h-24 bg-light-brown/30"></div>
+                    </div>
+                    <div class="pb-8">
+                        <p class="text-lg font-bold text-dark-brown">2013</p>
+                        <p class="text-dark-brown text-lg">수원삼성블루윙즈 이적</p>
+                        <p class="text-dark-brown text-sm mt-1">새로운 도전과 성장</p>
+                    </div>
+                </div>
+
+                <!-- 2014 -->
+                <div class="flex gap-4">
+                    <div class="flex flex-col items-center">
+                        <div class="w-4 h-4 bg-dark-brown rounded-full"></div>
+                        <div class="w-1 h-24 bg-light-brown/30"></div>
+                    </div>
+                    <div class="pb-8">
+                        <p class="text-lg font-bold text-dark-brown">2014</p>
+                        <p class="text-dark-brown text-lg">전북현대모터스 이적</p>
+                        <p class="text-dark-brown text-sm mt-1">한층 높은 무대에서의 활약</p>
+                    </div>
+                </div>
+
+                <!-- 2016 -->
+                <div class="flex gap-4">
+                    <div class="flex flex-col items-center">
+                        <div class="w-4 h-4 bg-dark-brown rounded-full"></div>
+                        <div class="w-1 h-24 bg-light-brown/30"></div>
+                    </div>
+                    <div class="pb-8">
+                        <p class="text-lg font-bold text-dark-brown">2016</p>
+                        <p class="text-dark-brown text-lg">청사FC 창단 및 감독</p>
+                        <p class="text-dark-brown text-sm mt-1">지도자로서의 새로운 시작</p>
+                    </div>
+                </div>
+
+                <!-- 2018~ -->
+                <div class="flex gap-4">
+                    <div class="flex flex-col items-center">
+                        <div class="w-4 h-4 bg-dark-brown rounded-full"></div>
+                    </div>
+                    <div>
+                        <p class="text-lg font-bold text-dark-brown">2018~</p>
+                        <p class="text-dark-brown text-lg">띠용때용FC 감독</p>
+                        <p class="text-dark-brown text-sm mt-1">현재까지 지속적인 코칭 활동</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Divider 3 -->
+    <div class="w-full overflow-hidden">
+        <img src="사진/3.jpg" alt="김가게 팀 활동 사진" class="w-full h-64 md:h-96 object-cover">
+    </div>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 px-4 bg-white/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-dark-brown mb-4">프로젝트</h2>
+            <p class="text-center text-lg text-dark-brown mb-12 max-w-2xl mx-auto">
+                다양한 풋살 프로그램과 팀 관리 경험
+            </p>
+
+            <!-- Portfolio Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio 1 -->
+                <div class="portfolio-card rounded-lg overflow-hidden shadow-md hover:shadow-xl transition bg-white">
+                    <div class="h-48 bg-gradient-to-br from-primary-pink to-light-pink flex items-center justify-center">
+                        <span class="text-5xl">⚽</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-brown mb-2">유소년 풋살 클리닉</h3>
+                        <p class="text-dark-brown text-sm">
+                            어린이 선수들을 위한 기초 기술 교육 및 체계적인 훈련 프로그램
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Portfolio 2 -->
+                <div class="portfolio-card rounded-lg overflow-hidden shadow-md hover:shadow-xl transition bg-white">
+                    <div class="h-48 bg-gradient-to-br from-primary-pink to-light-pink flex items-center justify-center">
+                        <span class="text-5xl">👩‍🏫</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-brown mb-2">여성 축구 아카데미</h3>
+                        <p class="text-dark-brown text-sm">
+                            중고등학생 및 성인 여성 선수들을 위한 전문 코칭 프로그램
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Portfolio 3 -->
+                <div class="portfolio-card rounded-lg overflow-hidden shadow-md hover:shadow-xl transition bg-white">
+                    <div class="h-48 bg-gradient-to-br from-primary-pink to-light-pink flex items-center justify-center">
+                        <span class="text-5xl">🏅</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-brown mb-2">청사FC 리그 우승</h3>
+                        <p class="text-dark-brown text-sm">
+                            2016년 청사FC 창단 이후 지속적인 팀 성장과 리그 우승 기록
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Portfolio 4 -->
+                <div class="portfolio-card rounded-lg overflow-hidden shadow-md hover:shadow-xl transition bg-white">
+                    <div class="h-48 bg-gradient-to-br from-primary-pink to-light-pink flex items-center justify-center">
+                        <span class="text-5xl">🎯</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-brown mb-2">개인 맞춤 코칭</h3>
+                        <p class="text-dark-brown text-sm">
+                            선수 개인의 수준과 목표에 맞춘 개별 레슨 및 피드백 제공
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Divider 4 -->
+    <div class="w-full overflow-hidden">
+        <img src="사진/4.jpeg" alt="김가게 개인 교육 사진" class="w-full h-64 md:h-96 object-cover">
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-dark-brown mb-4">연락처</h2>
+            <p class="text-lg text-dark-brown mb-12">
+                문의사항이 있으신가요? 아래 방법으로 연락 주세요.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Email Contact -->
+                <a href="mailto:kimganea1000@naver.com" class="contact-card bg-gradient-to-br from-primary-pink to-light-pink p-8 rounded-lg shadow-md hover:shadow-xl transition hover:scale-105">
+                    <div class="text-4xl mb-4">📧</div>
+                    <h3 class="text-xl font-bold text-dark-brown mb-2">이메일</h3>
+                    <p class="text-dark-brown font-semibold hover:text-light-brown transition">
+                        kimganea1000@naver.com
+                    </p>
+                </a>
+
+                <!-- Phone Contact -->
+                <a href="tel:01012341000" class="contact-card bg-gradient-to-br from-primary-pink to-light-pink p-8 rounded-lg shadow-md hover:shadow-xl transition hover:scale-105">
+                    <div class="text-4xl mb-4">📱</div>
+                    <h3 class="text-xl font-bold text-dark-brown mb-2">전화</h3>
+                    <p class="text-dark-brown font-semibold hover:text-light-brown transition">
+                        010-1234-1000
+                    </p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-brown text-white py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <!-- Footer Top Section -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <!-- Left: Company Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">회사정보</h3>
+                    <div class="space-y-1 text-xs text-white/80 leading-tight">
+                        <p><span class="font-semibold text-white">상호명:</span> 주식회사 김가네풋살</p>
+                        <p><span class="font-semibold text-white">대표자:</span> 김가네</p>
+                        <p><span class="font-semibold text-white">CEO:</span> 김가네</p>
+                        <p><span class="font-semibold text-white">사업자 번호:</span> 123-45-67890</p>
+                        <p><span class="font-semibold text-white">사업장주소:</span><br class="leading-none"><span class="text-white/70">서울특별시 금천구 정조대로56번길</span><br class="leading-none"><span class="text-white/70">금천축구센터 빌딩 지하1층</span></p>
+                        <p><span class="font-semibold text-white">주소:</span><br class="leading-none"><span class="text-white/70">서울특별시 중구 중앙로 1000길</span><br class="leading-none"><span class="text-white/70">천사빌당</span></p>
+                    </div>
+                </div>
+
+                <!-- Center: Contact -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">연락처</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-white/80 text-sm mb-2">📧 이메일</p>
+                            <a href="mailto:kimganea1000@naver.com" class="text-white hover:text-light-pink transition font-semibold">
+                                kimganea1000@naver.com
+                            </a>
+                        </div>
+                        <div>
+                            <p class="text-white/80 text-sm mb-2">📱 전화</p>
+                            <a href="tel:01012341000" class="text-white hover:text-light-pink transition font-semibold">
+                                010-1234-1000
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: SNS & Consultation -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">SNS & 상담</h3>
+                    <div class="flex gap-4 mb-8">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-white/20 hover:bg-light-pink hover:text-dark-brown transition flex items-center justify-center text-xl">
+                            📷
+                        </a>
+                        <a href="https://blog.naver.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-white/20 hover:bg-light-pink hover:text-dark-brown transition flex items-center justify-center text-xl">
+                            📝
+                        </a>
+                        <a href="https://www.naver.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-white/20 hover:bg-light-pink hover:text-dark-brown transition flex items-center justify-center text-xl">
+                            💬
+                        </a>
+                    </div>
+                    <a href="https://www.naver.com" target="_blank" rel="noopener noreferrer" class="inline-block bg-light-pink text-dark-brown px-6 py-3 rounded-lg font-semibold hover:bg-primary-pink transition">
+                        카톡 상담
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="border-t border-white/20 pt-8">
+                <p class="text-white/60 text-sm text-center">
+                    © 2024 Ganea Kim. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
